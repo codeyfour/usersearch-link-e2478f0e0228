@@ -47,7 +47,7 @@ const VeriSource_DATA = [
   {
     category: "searchEngines",
     icon: <Search className="w-5 h-5" />,
-    color: "from-blue-500 to-cyan-500",
+    color: "from-sky-600 to-cyan-500",
     items: [
       { 
         name: "Google", 
@@ -102,7 +102,7 @@ const VeriSource_DATA = [
   {
     category: "socialMedia",
     icon: <MessageSquare className="w-5 h-5" />,
-    color: "from-pink-500 to-rose-500",
+    color: "from-cyan-600 to-teal-500",
     items: [
       { 
         name: "Twitonomy", 
@@ -157,7 +157,7 @@ const VeriSource_DATA = [
   {
     category: "personSearch",
     icon: <User className="w-5 h-5" />,
-    color: "from-purple-500 to-indigo-500",
+    color: "from-teal-600 to-emerald-500",
     items: [
       { 
         name: "Email Reputation", 
@@ -218,7 +218,7 @@ const VeriSource_DATA = [
   {
     category: "imageMapping",
     icon: <Map className="w-5 h-5" />,
-    color: "from-emerald-500 to-teal-500",
+    color: "from-emerald-600 to-green-500",
     items: [
       { 
         name: "Tineye", 
@@ -267,7 +267,7 @@ const VeriSource_DATA = [
   {
     category: "corporateTech",
     icon: <Briefcase className="w-5 h-5" />,
-    color: "from-orange-500 to-red-500",
+    color: "from-amber-600 to-yellow-500",
     items: [
       { 
         name: "OpenCorporates", 
@@ -310,7 +310,7 @@ const VeriSource_DATA = [
   {
     category: "transportLive",
     icon: <Activity className="w-5 h-5" />,
-    color: "from-yellow-500 to-amber-500",
+    color: "from-indigo-600 to-blue-500",
     items: [
       { 
         name: "MarineTraffic", 
@@ -347,7 +347,7 @@ const VeriSource_DATA = [
   {
     category: "artificialIntelligence",
     icon: <Cpu className="w-5 h-5" />,
-    color: "from-violet-500 to-purple-500",
+    color: "from-VeriSource-600 to-cyan-500",
     items: [
       { 
         name: "ChatGPT", 
@@ -384,7 +384,7 @@ const VeriSource_DATA = [
   {
     category: "verificationBlogs",
     icon: <CheckCircle className="w-5 h-5" />,
-    color: "from-green-500 to-emerald-500",
+    color: "from-emerald-600 to-teal-500",
     items: [
       { 
         name: "Bellingcat", 
@@ -943,11 +943,11 @@ export default function App() {
                   {favorites.map((item, idx) => (
                     <div
                       key={idx}
-                      className={`group relative p-6 rounded-2xl border transition-all duration-300 card-hover backdrop-blur-sm ${theme.card} hover:border-pink-500/40 hover:shadow-xl hover:shadow-pink-500/5`}
+                      className={`group relative p-6 rounded-2xl border transition-all duration-300 card-hover backdrop-blur-sm ${theme.card} hover:border-VeriSource-500/40 hover:shadow-xl hover:shadow-VeriSource-500/5`}
                     >
                       <div className="flex justify-between items-start mb-4">
-                        <div className="flex-1 min-w-0">
-                          <h3 className={`font-semibold transition-colors truncate pr-4 text-lg ${isDarkMode ? 'text-slate-100 group-hover:text-white' : 'text-slate-800 group-hover:text-pink-600'}`}>
+                        <div className="flex-1 min-w-0 pr-2">
+                          <h3 className={`font-bold font-display leading-snug break-words text-base sm:text-lg transition-colors ${isDarkMode ? 'text-slate-100 group-hover:text-white' : 'text-slate-800 group-hover:text-VeriSource-600'}`}>
                             {item.name}
                           </h3>
                         </div>
@@ -957,7 +957,7 @@ export default function App() {
                               e.preventDefault();
                               toggleFavorite(item);
                             }}
-                            className="p-2 rounded-lg transition-all hover:scale-110 text-pink-500 hover:text-pink-400"
+                            className="p-2 rounded-lg transition-all hover:scale-110 text-yellow-400 hover:text-yellow-300"
                           >
                             <Star className="w-4 h-4 fill-current" />
                           </button>
@@ -965,7 +965,7 @@ export default function App() {
                             href={item.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className={`p-2 rounded-lg transition-all hover:scale-110 ${isDarkMode ? 'text-slate-600 hover:text-VeriSource-400' : 'text-slate-300 hover:text-VeriSource-600'}`}
+                            className={`p-2 rounded-lg transition-all hover:scale-110 ${isDarkMode ? 'text-slate-400 hover:text-VeriSource-400' : 'text-slate-500 hover:text-VeriSource-600'}`}
                           >
                             <ExternalLink className="w-4 h-4" />
                           </a>
@@ -974,7 +974,7 @@ export default function App() {
                       <p className={`text-sm line-clamp-2 leading-relaxed ${theme.textSub}`}>
                         {t(`tools.${item.descKey}`)}
                       </p>
-                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-pink-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-VeriSource-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
                     </div>
                   ))}
                 </div>
