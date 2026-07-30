@@ -21,7 +21,7 @@ export const OSINT_DATA = [
   {
     category: "searchEngines",
     icon: <Search className="w-5 h-5" />,
-    color: "from-blue-500 to-cyan-500",
+    color: "from-sky-600 to-cyan-500",
     items: [
       { 
         name: "Google", 
@@ -76,7 +76,7 @@ export const OSINT_DATA = [
   {
     category: "socialMedia",
     icon: <MessageSquare className="w-5 h-5" />,
-    color: "from-pink-500 to-rose-500",
+    color: "from-cyan-600 to-teal-500",
     items: [
       { 
         name: "Twitonomy", 
@@ -131,7 +131,7 @@ export const OSINT_DATA = [
   {
     category: "personSearch",
     icon: <User className="w-5 h-5" />,
-    color: "from-purple-500 to-indigo-500",
+    color: "from-teal-600 to-emerald-500",
     items: [
       { 
         name: "Email Reputation", 
@@ -186,7 +186,7 @@ export const OSINT_DATA = [
   {
     category: "imageMapping",
     icon: <Map className="w-5 h-5" />,
-    color: "from-emerald-500 to-teal-500",
+    color: "from-emerald-600 to-green-500",
     items: [
       { 
         name: "Tineye", 
@@ -235,7 +235,7 @@ export const OSINT_DATA = [
   {
     category: "corporateTech",
     icon: <Briefcase className="w-5 h-5" />,
-    color: "from-orange-500 to-red-500",
+    color: "from-amber-600 to-yellow-500",
     items: [
       { 
         name: "OpenCorporates", 
@@ -278,7 +278,7 @@ export const OSINT_DATA = [
   {
     category: "transportLive",
     icon: <Activity className="w-5 h-5" />,
-    color: "from-yellow-500 to-amber-500",
+    color: "from-indigo-600 to-blue-500",
     items: [
       { 
         name: "MarineTraffic", 
@@ -315,7 +315,7 @@ export const OSINT_DATA = [
   {
     category: "artificialIntelligence",
     icon: <Cpu className="w-5 h-5" />,
-    color: "from-violet-500 to-purple-500",
+    color: "from-VeriSource-600 to-cyan-500",
     items: [
       { 
         name: "ChatGPT", 
@@ -352,7 +352,7 @@ export const OSINT_DATA = [
   {
     category: "verificationBlogs",
     icon: <CheckCircle className="w-5 h-5" />,
-    color: "from-green-500 to-emerald-500",
+    color: "from-emerald-600 to-teal-500",
     items: [
       { 
         name: "Bellingcat", 

@@ -639,180 +639,180 @@ export default function App() {
 
   const categories = ["all", ...VeriSource_DATA.map(c => c.category)];
 
-  // Tag color mapping
+  // Tag colors mapping - Cyber Intelligence Palette (No purple/pink AI pastels)
   const getTagColor = (tag) => {
     const colorMap = {
-      // Search engines
-      'general': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'popular': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'worldwide': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'advanced': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
-      'filters': 'bg-indigo-500/20 text-indigo-400 border border-indigo-500/30',
-      'precise': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'security': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'dorks': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'vulnerabilities': 'bg-red-600/20 text-red-300 border border-red-600/30',
-      'microsoft': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'alternative': 'bg-gray-500/20 text-gray-400 border border-gray-500/30',
-      'images': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'russia': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'cyrillic': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'regional': 'bg-amber-500/20 text-amber-400 border border-amber-500/30',
-      'china': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'chinese': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'privacy': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'anonymous': 'bg-green-600/20 text-green-300 border border-green-600/30',
-      'no-tracking': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'google-proxy': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
+      // Search Engines
+      'general': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
+      'popular': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'worldwide': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'advanced': 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/30',
+      'filters': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'precise': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'security': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'dorks': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'vulnerabilities': 'bg-rose-500/20 text-rose-300 border border-rose-500/30',
+      'microsoft': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
+      'alternative': 'bg-slate-700/50 text-slate-300 border border-slate-600/50',
+      'images': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'russia': 'bg-red-600/20 text-red-300 border border-red-600/30',
+      'cyrillic': 'bg-sky-600/20 text-sky-300 border border-sky-600/30',
+      'regional': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'china': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'chinese': 'bg-teal-600/20 text-teal-300 border border-teal-600/30',
+      'privacy': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'anonymous': 'bg-emerald-600/20 text-emerald-300 border border-emerald-600/30',
+      'no-tracking': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'google-proxy': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
       // Social Media
-      'twitter': 'bg-sky-500/20 text-sky-400 border border-sky-500/30',
-      'analytics': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'statistics': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'bots': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'automation': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'detection': 'bg-yellow-500/20 text-yellow-400 border border-yellow-500/30',
-      'archive': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'deleted': 'bg-gray-500/20 text-gray-400 border border-gray-500/30',
-      'history': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'instagram': 'bg-pink-500/20 text-pink-400 border border-pink-500/30',
-      'profiles': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'analysis': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'viewer': 'bg-pink-500/20 text-pink-400 border border-pink-500/30',
-      'tiktok': 'bg-black/30 text-white border border-slate-500/30',
-      'videos': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'search': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'telegram': 'bg-sky-500/20 text-sky-400 border border-sky-500/30',
-      'channels': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
+      'twitter': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
+      'analytics': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'statistics': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'bots': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'automation': 'bg-orange-500/20 text-orange-300 border border-orange-500/30',
+      'detection': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'archive': 'bg-slate-700/50 text-slate-300 border border-slate-600/50',
+      'deleted': 'bg-slate-600/40 text-slate-300 border border-slate-500/30',
+      'history': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'instagram': 'bg-cyan-600/20 text-cyan-300 border border-cyan-600/30',
+      'profiles': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'analysis': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'viewer': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
+      'tiktok': 'bg-slate-800 text-slate-200 border border-slate-600/50',
+      'videos': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'search': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'telegram': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
+      'channels': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
       'facebook': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
       // Person Search
-      'email': 'bg-amber-500/20 text-amber-400 border border-amber-500/30',
-      'validation': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'reputation': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'gmail': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'google': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'accounts': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'finder': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'business': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'username': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'social': 'bg-pink-500/20 text-pink-400 border border-pink-500/30',
-      'availability': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'comprehensive': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'platforms': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'breach': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'passwords': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'people': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'global': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'deep-web': 'bg-slate-500/20 text-slate-400 border border-slate-500/30',
-      'reverse': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'phone': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'address': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
+      'email': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'validation': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'reputation': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'gmail': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'google': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'accounts': 'bg-cyan-600/20 text-cyan-300 border border-cyan-600/30',
+      'finder': 'bg-amber-600/20 text-amber-300 border border-amber-600/30',
+      'business': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'username': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'social': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
+      'availability': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'comprehensive': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'platforms': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'breach': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'passwords': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'people': 'bg-teal-600/20 text-teal-300 border border-teal-600/30',
+      'global': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'deep-web': 'bg-slate-700/50 text-slate-300 border border-slate-600/50',
+      'reverse': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'phone': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'address': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
       // Image & Mapping
-      'image': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'face': 'bg-pink-500/20 text-pink-400 border border-pink-500/30',
-      'recognition': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'ai': 'bg-violet-500/20 text-violet-400 border border-violet-500/30',
-      'geolocation': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'shadow': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'time': 'bg-yellow-500/20 text-yellow-400 border border-yellow-500/30',
-      'metadata': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'forensics': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'streetview': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'comparison': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'maps': 'bg-green-500/20 text-green-400 border border-green-500/30',
+      'image': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'face': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'recognition': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'ai': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'geolocation': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'shadow': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'time': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'metadata': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'forensics': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'streetview': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'comparison': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'maps': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
       'satellite': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
       'weather': 'bg-cyan-600/20 text-cyan-300 border border-cyan-600/30',
-      'live': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'mountains': 'bg-amber-500/20 text-amber-400 border border-amber-500/30',
-      'geography': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'identification': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
+      'live': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'mountains': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'geography': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'identification': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
       // Corporate & Tech
-      'companies': 'bg-slate-500/20 text-slate-400 border border-slate-500/30',
-      'corporate': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'database': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'panama-papers': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'offshore': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'financial': 'bg-green-500/20 text-green-400 border border-green-500/30',
+      'companies': 'bg-slate-700/50 text-slate-300 border border-slate-600/50',
+      'corporate': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'database': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'panama-papers': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'offshore': 'bg-teal-600/20 text-teal-300 border border-teal-600/30',
+      'financial': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
       'technology': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
-      'stack': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'website': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'url': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'domain': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'infrastructure': 'bg-orange-600/20 text-orange-300 border border-orange-600/30',
-      'dns': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'encoding': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'decoding': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
+      'stack': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'website': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'url': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'domain': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'infrastructure': 'bg-amber-600/20 text-amber-300 border border-amber-600/30',
+      'dns': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'encoding': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'decoding': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
       // Transport & Live
-      'ships': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'maritime': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'tracking': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'flights': 'bg-sky-500/20 text-sky-400 border border-sky-500/30',
+      'ships': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'maritime': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'tracking': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'flights': 'bg-sky-500/20 text-sky-300 border border-sky-500/30',
       'aircraft': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
-      'railway': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'trains': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'radio': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
+      'railway': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'trains': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'radio': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
       'scanner': 'bg-red-600/20 text-red-300 border border-red-600/30',
-      'emergency': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'webcams': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
+      'emergency': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'webcams': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
       // AI
-      'openai': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'language': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'assistant': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'multimodal': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'anthropic': 'bg-purple-600/20 text-purple-300 border border-purple-600/30',
-      'helpful': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'harmless': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'research': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
+      'openai': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'language': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'assistant': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'multimodal': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'anthropic': 'bg-amber-600/20 text-amber-300 border border-amber-600/30',
+      'helpful': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'harmless': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'research': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
       'papers': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
-      'scientific': 'bg-green-600/20 text-green-300 border border-green-600/30',
-      'humanizer': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'bypass': 'bg-red-500/20 text-red-400 border border-red-500/30',
+      'scientific': 'bg-emerald-600/20 text-emerald-300 border border-emerald-600/30',
+      'humanizer': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'bypass': 'bg-red-500/20 text-red-300 border border-red-500/30',
       // Verification & Blogs
-      'journalism': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'investigation': 'bg-red-500/20 text-red-400 border border-red-500/30',
-      'verification': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'fact-check': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
-      'debunking': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'rumors': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
+      'journalism': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'investigation': 'bg-red-500/20 text-red-300 border border-red-500/30',
+      'verification': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'fact-check': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
+      'debunking': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'rumors': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
       'directory': 'bg-blue-600/20 text-blue-300 border border-blue-600/30',
-      'tools': 'bg-slate-500/20 text-slate-400 border border-slate-500/30',
-      'michael-bazzell': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'methods': 'bg-orange-500/20 text-orange-400 border border-orange-500/30',
-      'training': 'bg-green-500/20 text-green-400 border border-green-500/30',
-      'weekly': 'bg-blue-500/20 text-blue-400 border border-blue-500/30',
-      'blog': 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-      'updates': 'bg-cyan-500/20 text-cyan-400 border border-cyan-500/30',
+      'tools': 'bg-slate-700/50 text-slate-300 border border-slate-600/50',
+      'michael-bazzell': 'bg-cyan-600/20 text-cyan-300 border border-cyan-600/30',
+      'methods': 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+      'training': 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30',
+      'weekly': 'bg-blue-500/20 text-blue-300 border border-blue-500/30',
+      'blog': 'bg-teal-500/20 text-teal-300 border border-teal-500/30',
+      'updates': 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30',
     };
 
-    return colorMap[tag] || 'bg-slate-700/40 text-slate-300 border border-slate-600/30';
+    return colorMap[tag] || 'bg-slate-800/60 text-slate-200 border border-slate-700/50';
   };
 
-  // Theme colors - More organic and warm
+  // Theme colors - High Contrast Cyber Intelligence Palette
   const theme = {
     bg: isDarkMode ? 'bg-slate-950' : 'bg-slate-50',
-    sidebar: isDarkMode ? 'bg-slate-900/95 border-slate-800/50 backdrop-blur-sm' : 'bg-white/95 border-slate-200 backdrop-blur-sm',
-    card: isDarkMode ? 'bg-slate-900/60 border-slate-800/50 hover:bg-slate-800/60' : 'bg-white/90 border-slate-200 hover:bg-slate-50/90 shadow-sm',
+    sidebar: isDarkMode ? 'bg-slate-900/95 border-slate-800/60 backdrop-blur-sm' : 'bg-white/95 border-slate-200 backdrop-blur-sm',
+    card: isDarkMode ? 'bg-slate-900/70 border-slate-800/60 hover:bg-slate-800/70' : 'bg-white/90 border-slate-200 hover:bg-slate-50/90 shadow-sm',
     textMain: isDarkMode ? 'text-slate-100' : 'text-slate-900',
-    textSub: isDarkMode ? 'text-slate-400' : 'text-slate-600',
-    input: isDarkMode ? 'bg-slate-900/80 border-slate-700 text-slate-100 placeholder:text-slate-500' : 'bg-white border-slate-300 text-slate-900 placeholder:text-slate-500',
-    header: isDarkMode ? 'bg-slate-900/95 border-slate-800/50 backdrop-blur-md' : 'bg-white/95 border-slate-200 backdrop-blur-md',
-    aiBox: isDarkMode ? 'bg-slate-950/80 border-slate-800/50' : 'bg-slate-50/80 border-slate-200',
+    textSub: isDarkMode ? 'text-slate-300' : 'text-slate-600',
+    input: isDarkMode ? 'bg-slate-900/90 border-slate-700 text-slate-100 placeholder:text-slate-400 font-mono text-sm' : 'bg-white border-slate-300 text-slate-900 placeholder:text-slate-400 font-mono text-sm',
+    header: isDarkMode ? 'bg-slate-900/95 border-slate-800/60 backdrop-blur-md' : 'bg-white/95 border-slate-200 backdrop-blur-md',
+    aiBox: isDarkMode ? 'bg-slate-950/90 border-slate-800/60' : 'bg-slate-50/90 border-slate-200',
     accent: 'from-VeriSource-600 to-VeriSource-500'
   };
 
   return (
-    <div className={`min-h-screen ${theme.bg} ${theme.textMain} font-sans selection:bg-VeriSource-500/30 transition-all duration-500`}>
+    <div className={`min-h-screen ${theme.bg} ${theme.textMain} font-sans selection:bg-VeriSource-500/30 transition-all duration-300`}>
       {/* Header with improved styling */}
       <header className={`flex items-center justify-between p-3 sm:p-4 sticky top-0 z-50 ${theme.header} border-b lg:px-8`}>
         <div className="flex items-center gap-3">
           <div className="relative">
-            <Shield className="w-6 sm:w-7 h-6 sm:h-7 text-VeriSource-500 animate-pulse" />
-            <div className="absolute -inset-1 bg-gradient-to-r from-VeriSource-500/20 to-transparent rounded-full animate-ping"></div>
+            <Shield className="w-6 sm:w-7 h-6 sm:h-7 text-VeriSource-400 animate-pulse" />
+            <div className="absolute -inset-1 bg-VeriSource-500/20 rounded-full animate-ping"></div>
           </div>
           <div>
-            <h1 className="font-bold text-lg sm:text-xl tracking-tight">
-              {t('header.title')} <span className="text-VeriSource-500 font-display">HUB</span>
+            <h1 className="font-bold text-lg sm:text-xl tracking-tight font-display text-slate-100">
+              {t('header.title')} <span className="text-VeriSource-400 font-display">HUB</span>
             </h1>
-            <p className={`text-xs ${theme.textSub} hidden sm:block`}>{t('header.subtitle')}</p>
+            <p className={`text-xs ${theme.textSub} hidden sm:block font-sans`}>{t('header.subtitle')}</p>
           </div>
         </div>
         
@@ -829,7 +829,7 @@ export default function App() {
                 <button
                   key={lang}
                   onClick={() => changeLanguage(lang)}
-                  className={`w-full px-4 py-2 text-left text-sm transition-colors ${currentLanguage === lang ? 'text-VeriSource-500 font-semibold' : theme.textSub} hover:bg-slate-100 dark:hover:bg-slate-800`}
+                  className={`w-full px-4 py-2 text-left text-sm font-mono transition-colors ${currentLanguage === lang ? 'text-VeriSource-400 font-semibold' : theme.textSub} hover:bg-slate-100 dark:hover:bg-slate-800`}
                 >
                   {lang.toUpperCase()}
                 </button>
@@ -856,15 +856,15 @@ export default function App() {
         </div>
       </header>
 
-      <div className="flex">
-        {/* Enhanced Sidebar */}
+      <div className="flex items-start">
+        {/* Enhanced Sidebar - Sticky non-stretching column */}
         <aside className={`
-          fixed lg:sticky top-0 lg:top-[73px] left-0 z-40 h-[calc(100vh-73px)] w-full sm:w-80 lg:w-72 ${theme.sidebar} border-r transition-all duration-300
+          fixed lg:sticky top-0 lg:top-[73px] left-0 z-40 h-[calc(100vh-73px)] self-start w-full sm:w-80 lg:w-72 ${theme.sidebar} border-r transition-all duration-300 shrink-0
           ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
         `}>
-          <nav className="px-4 py-6 overflow-y-auto h-full custom-scrollbar">
-            <div className="mb-6">
-              <p className={`px-3 mb-3 text-xs font-semibold uppercase tracking-widest ${isDarkMode ? 'text-slate-500' : 'text-slate-400'}`}>
+          <nav className="px-4 py-6 overflow-y-auto h-full custom-scrollbar flex flex-col justify-between">
+            <div>
+              <p className="px-3 mb-3 text-xs font-mono font-semibold uppercase tracking-widest text-slate-300">
                 {t('nav.categories')}
               </p>
               {categories.map((cat) => {
@@ -881,33 +881,31 @@ export default function App() {
                       setShowFavorites(false);
                       setShowHistory(false);
                     }}
-                    className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 mb-2 group
+                    className={`w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 mb-1.5 group
                       ${isActive
-                        ? 'bg-gradient-to-r from-VeriSource-600 to-VeriSource-500 text-white shadow-lg shadow-VeriSource-500/25 scale-[1.02]' 
+                        ? 'bg-gradient-to-r from-VeriSource-600 to-VeriSource-500 text-white shadow-lg shadow-VeriSource-500/25 scale-[1.01]' 
                         : isDarkMode 
-                          ? 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100' 
-                          : 'text-slate-600 hover:bg-slate-100/70 hover:text-slate-900'
+                          ? 'text-slate-300 hover:bg-slate-800/70 hover:text-slate-100' 
+                          : 'text-slate-700 hover:bg-slate-100/70 hover:text-slate-900'
                       }
                     `}
                   >
-                    <div className={`p-1.5 rounded-lg transition-colors ${isActive ? 'bg-white/20' : 'bg-slate-100/10'}`}>
+                    <div className={`p-1.5 rounded-lg transition-colors ${isActive ? 'bg-white/20' : 'bg-slate-800/60 border border-slate-700/50 text-VeriSource-400'}`}>
                       {cat === "all" ? <Globe className="w-4 h-4" /> : (categoryData?.icon || <ChevronRight className="w-4 h-4" />)}
                     </div>
-                    {t(`categories.${cat}`)}
-                    {!isActive && <ChevronRight className="w-3 h-3 ml-auto opacity-0 group-hover:opacity-50 transition-opacity" />}
+                    <span className="font-sans">{t(`categories.${cat}`)}</span>
+                    {!isActive && <ChevronRight className="w-3 h-3 ml-auto opacity-0 group-hover:opacity-60 transition-opacity" />}
                   </button>
                 );
               })}
             </div>
 
-            {/* Stats */}
-            <div className={`mt-6 p-4 rounded-xl border ${isDarkMode ? 'bg-slate-800/30 border-slate-800/50' : 'bg-slate-50/50 border-slate-200'}`}>
-              <div className="flex items-center justify-between text-xs">
-                <span className={theme.textSub}>{t('search.results')}</span>
-                <span className="font-mono text-VeriSource-500">
-                  {filteredData.reduce((acc, curr) => acc + curr.items.length, 0)}
-                </span>
-              </div>
+            {/* Stats - Clean borderless row (no nested cards) */}
+            <div className="mt-6 pt-4 px-3 border-t border-slate-800/60 flex items-center justify-between text-xs font-mono">
+              <span className="text-slate-300">{t('search.results')}</span>
+              <span className="px-2.5 py-0.5 rounded-full bg-VeriSource-500/10 text-VeriSource-400 border border-VeriSource-500/30 font-semibold">
+                {filteredData.reduce((acc, curr) => acc + curr.items.length, 0)}
+              </span>
             </div>
           </nav>
         </aside>
@@ -1048,10 +1046,10 @@ export default function App() {
                           <div className="absolute inset-0 rounded-xl bg-white/20 blur-sm"></div>
                         </div>
                         <div>
-                          <h2 className={`text-2xl font-bold tracking-tight ${isDarkMode ? 'text-white' : 'text-slate-900'}`}>
+                          <h2 className={`text-2xl font-bold font-display tracking-tight ${isDarkMode ? 'text-white' : 'text-slate-900'}`}>
                             {t(`categories.${category.category}`)}
                           </h2>
-                          <p className={`text-sm ${theme.textSub} mt-1`}>
+                          <p className="text-xs font-mono text-slate-300 mt-1">
                             {category.items.length} {category.items.length === 1 ? 'herramienta' : 'herramientas'}
                           </p>
                         </div>
@@ -1070,12 +1068,12 @@ export default function App() {
                             >
                               <div className="flex justify-between items-start mb-4">
                                 <div className="flex-1 min-w-0">
-                                  <h3 className={`font-semibold transition-colors truncate pr-4 text-lg ${isDarkMode ? 'text-slate-100 group-hover:text-white' : 'text-slate-800 group-hover:text-VeriSource-600'}`}>
+                                  <h3 className={`font-bold font-display leading-snug break-words text-base sm:text-lg transition-colors pr-2 ${isDarkMode ? 'text-slate-100 group-hover:text-white' : 'text-slate-800 group-hover:text-VeriSource-600'}`}>
                                     {item.name}
                                   </h3>
-                                  <div className="flex items-center gap-2 mt-2">
+                                  <div className="flex flex-wrap items-center gap-1.5 mt-2">
                                     {item.tags.slice(0, 2).map(tag => (
-                                      <span key={tag} className={`px-2 py-1 rounded-md text-xs font-medium transition-colors ${getTagColor(tag)}`}>
+                                      <span key={tag} className={`px-2 py-0.5 rounded-md text-xs font-mono font-medium transition-colors ${getTagColor(tag)}`}>
                                         {tag}
                                       </span>
                                     ))}
@@ -1087,7 +1085,7 @@ export default function App() {
                                       e.preventDefault();
                                       toggleFavorite(item);
                                     }}
-                                    className={`p-2 rounded-lg transition-all hover:scale-110 ${isFavorite ? 'text-yellow-500 hover:text-yellow-400' : 'text-slate-400 hover:text-yellow-500'}`}
+                                    className={`p-2 rounded-lg transition-all hover:scale-110 ${isFavorite ? 'text-yellow-400 hover:text-yellow-300' : 'text-slate-400 hover:text-yellow-400'}`}
                                   >
                                     {isFavorite ? <Star className="w-4 h-4 fill-current" /> : <Star className="w-4 h-4" />}
                                   </button>
@@ -1095,7 +1093,7 @@ export default function App() {
                                     href={item.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className={`p-2 rounded-lg transition-all hover:scale-110 ${isDarkMode ? 'text-slate-600 hover:text-VeriSource-400' : 'text-slate-300 hover:text-VeriSource-600'}`}
+                                    className={`p-2 rounded-lg transition-all hover:scale-110 ${isDarkMode ? 'text-slate-400 hover:text-VeriSource-400' : 'text-slate-500 hover:text-VeriSource-600'}`}
                                   >
                                     <ExternalLink className="w-4 h-4" />
                                   </a>
@@ -1134,8 +1132,8 @@ export default function App() {
               <div className="mb-10 text-center">
                 <div className="flex items-center justify-center gap-3 mb-4">
                   <div className="relative">
-                    <Sparkles className="w-8 h-8 text-violet-500 animate-pulse" />
-                    <div className="absolute -inset-2 bg-gradient-to-r from-violet-500/20 to-purple-500/20 rounded-full animate-ping"></div>
+                    <Sparkles className="w-8 h-8 text-VeriSource-500 animate-pulse" />
+                    <div className="absolute -inset-2 bg-gradient-to-r from-VeriSource-500/20 to-cyber-500/20 rounded-full animate-ping"></div>
                   </div>
                   <h2 className={`text-4xl font-bold ${isDarkMode ? 'text-white' : 'text-slate-900'}`}>
                     {t('ai.title')}
@@ -1158,7 +1156,7 @@ export default function App() {
                         key={mode.key}
                         onClick={() => setAiMode(mode.key)}
                         className={`flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-medium transition-all ${aiMode === mode.key 
-                          ? 'bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-lg' 
+                          ? 'bg-gradient-to-r from-VeriSource-600 to-VeriSource-500 text-white shadow-lg' 
                           : 'text-slate-500 hover:text-slate-700 dark:hover:text-slate-300'}`}
                       >
                         {mode.icon}
@@ -1170,7 +1168,7 @@ export default function App() {
 
                 {/* Input Section */}
                 <div className={`border rounded-3xl p-8 shadow-2xl backdrop-blur-sm ${isDarkMode ? 'bg-slate-900/80 border-slate-800' : 'bg-white/90 border-slate-200'}`}>
-                  <div className="flex items-center gap-3 mb-6 text-violet-500 font-mono text-sm uppercase tracking-widest">
+                  <div className="flex items-center gap-3 mb-6 text-VeriSource-500 font-mono text-sm uppercase tracking-widest">
                     <Terminal className="w-5 h-5" />
                     <span>{aiMode === 'plan' ? t('ai.leadAnalysis') : t('ai.querySynthesis')}</span>
                   </div>
@@ -1178,12 +1176,12 @@ export default function App() {
                     value={aiInput}
                     onChange={(e) => setAiInput(e.target.value)}
                     placeholder={aiMode === 'plan' ? t('ai.planPlaceholder') : t('ai.dorkPlaceholder')}
-                    className={`w-full border rounded-2xl p-6 transition-all outline-none focus:ring-2 focus:ring-violet-500/30 h-40 resize-none mb-6 text-lg ${theme.input} ${isDarkMode ? 'focus:border-violet-500' : 'focus:border-violet-400'}`}
+                    className={`w-full border rounded-2xl p-6 transition-all outline-none focus:ring-2 focus:ring-VeriSource-500/30 h-40 resize-none mb-6 text-lg ${theme.input} ${isDarkMode ? 'focus:border-VeriSource-500' : 'focus:border-VeriSource-400'}`}
                   />
                   <button
                     onClick={handleAiAction}
                     disabled={aiLoading || !aiInput.trim()}
-                    className="w-full bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-3 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-lg hover:shadow-xl text-lg"
+                    className="w-full bg-gradient-to-r from-VeriSource-600 to-VeriSource-500 hover:from-VeriSource-700 hover:to-VeriSource-600 text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-3 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-lg hover:shadow-xl text-lg"
                   >
                     {aiLoading ? (
                       <Loader2 className="w-6 h-6 animate-spin" />

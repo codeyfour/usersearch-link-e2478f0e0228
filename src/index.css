@@ -64,9 +64,9 @@ body {
   border: 1px solid rgba(71, 85, 105, 0.3);
 }
 
-/* Gradient text */
+/* Gradient text - Cyber Intelligence theme */
 .gradient-text {
-  background: linear-gradient(135deg, #0ea5e9, #8b5cf6);
+  background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 50%, #22c55e 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
