@@ -84,6 +84,8 @@ export const translations = {
       // Person Search
       emailRep: "Validar direcciones de email",
       epieos: "Identificar cuentas de Gmail",
+      userSearch: "Investigación profesional de nombres de usuario, correos y teléfonos con datos públicos y prémium en una plataforma.",
+      userSearchAccess: "Algunas búsquedas de usuarios no requieren cuenta; el acceso completo requiere una cuenta aprobada y los datos prémium son de pago. Uso profesional para personas de 18 años o más, sujeto a los criterios de admisión del proveedor.",
       hunter: "Buscador de direcciones de email",
       instantUsername: "Buscar usuarios en plataformas",
       whatsmyname: "Búsqueda exhaustiva de nombres de usuario",
@@ -235,6 +237,8 @@ export const translations = {
       // Person Search
       emailRep: "Validate email addresses",
       epieos: "Identify Gmail accounts",
+      userSearch: "Professional username, email and phone research across public and premium data in one platform.",
+      userSearchAccess: "Some username searches need no account; full access needs an approved account and premium data is paid. For professional use by adults aged 18 or over; provider eligibility checks apply.",
       hunter: "Email address finder",
       instantUsername: "Search handles across platforms",
       whatsmyname: "Extensive username search",
