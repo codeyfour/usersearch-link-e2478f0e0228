@@ -54,9 +54,14 @@ export const ToolCard = memo(function ToolCard({
             </a>
           </div>
         </div>
-        <p className={`text-sm line-clamp-2 leading-relaxed ${themeSub}`}>
+        <p className={`text-sm ${item.detailsKey ? '' : 'line-clamp-2 '}leading-relaxed ${themeSub}`}>
           {t(`tools.${item.descKey}`)}
         </p>
+        {item.detailsKey && (
+          <p className={`mt-2 text-xs leading-relaxed ${themeSub}`}>
+            {t(`tools.${item.detailsKey}`)}
+          </p>
+        )}
       </div>
 
       <div className="mt-4 pt-3 border-t border-slate-800/50 flex items-center justify-between text-xs font-mono">
