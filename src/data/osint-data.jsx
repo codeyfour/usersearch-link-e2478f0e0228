@@ -133,6 +133,13 @@ export const OSINT_DATA = [
     icon: <User className="w-5 h-5" />,
     color: "from-teal-600 to-emerald-500",
     items: [
+      {
+        name: "UserSearch",
+        url: "https://usersearch.com/",
+        descKey: "userSearch",
+        detailsKey: "userSearchAccess",
+        tags: ["username", "premium", "email", "phone"]
+      },
       { 
         name: "Email Reputation", 
         url: "https://emailrep.io/", 
